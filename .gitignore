@@ -1,0 +1,6 @@
+.DS_Store
+*.bak
+*.bin
+*.log
+*.ips
+diagnose-output.txt
